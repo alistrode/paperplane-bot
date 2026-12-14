@@ -13,7 +13,7 @@ Telegram 全功能机器人：群管理 + 私聊客服工单 + 自助发卡 + �
 
 ## 分发
 
-- `release/PaperPlaneBot-1.0.0-win10-x64.zip`：解压后双击 `start.bat`；首次运行会从 `.env.example` 创建 `.env`，填写 `BOT_TOKEN` 与 `ADMIN_IDS` 后启动。需本机可访问 Telegram。
+- `release/PaperPlaneBot-1.0.0-win10-x64.zip`（同一文件也发布在 [Releases](https://github.com/alistrode/paperplane-bot/releases)）：解压后双击 `start.bat`；首次运行会从 `.env.example` 创建 `.env`，填写 `BOT_TOKEN` 与 `ADMIN_IDS` 后启动。需本机可访问 Telegram。
 - 校验：`release/SHA256SUMS`；包清单：`release/PACKAGE.json`。
 - 源码运行：`cd src` 后按 [src/README.md](src/README.md) 使用 `.venv` 或系统 Python 安装依赖。
 

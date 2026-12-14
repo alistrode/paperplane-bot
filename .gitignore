@@ -1,0 +1,13 @@
+# 本机私密配置与运行状态
+src/.env
+src/data/
+src/.venv/
+src/.pytest-tmp/
+src/.pytest_cache/
+src/.ruff_cache/
+**/__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.part

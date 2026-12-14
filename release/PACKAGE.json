@@ -1,0 +1,42 @@
+{
+  "name": "PaperPlaneBot",
+  "display_name": "纸飞机机器人",
+  "version": "1.0.0",
+  "platform": "win10",
+  "arch": "x64",
+  "entrypoint": "start.bat",
+  "runtime": {
+    "language": "Python",
+    "version": "3.12.2",
+    "mode": "bundled",
+    "path": "runtime/python"
+  },
+  "package": {
+    "file": "PaperPlaneBot-1.0.0-win10-x64.zip",
+    "size_bytes": 18022740,
+    "sha256": "910f7e839508620d34cc5ef0b28f7f30720b0b577caf3354243d30e7eba0e8c5"
+  },
+  "source": {
+    "commit": "3897003121c3a6adca96e1c2fc5d2b192dbacc4c",
+    "path": "src/",
+    "file_count": 82,
+    "files_sha256": "55195ef05c0a1f4f476f31e1ee9708b860502cf2bb33e293aab1f6accd935114",
+    "files_sha256_algorithm": "SHA-256 over sorted lines '<relative_path>:<file_sha256>\\n' for packaged non-runtime files"
+  },
+  "contains_credentials": false,
+  "includes": [
+    "src (application source, tests, tools, docs)",
+    "runtime/python (Python 3.12.2 runtime + production dependencies)",
+    "assets (icons and preview images)"
+  ],
+  "excludes": [
+    ".env (real BOT_TOKEN)",
+    "data/ (bot.db, logs, network proxy config, lock/pid files)",
+    ".venv/ (developer virtual environment)",
+    "__pycache__/, .pytest_cache/, .pytest-tmp/, .ruff_cache/",
+    "desktop shortcut (.lnk)"
+  ],
+  "built_at_utc": "2026-12-14T16:10:31Z",
+  "product": "Telegram bot",
+  "requirements": "src/requirements.txt"
+}
